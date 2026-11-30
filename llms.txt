@@ -7,7 +7,7 @@
 - Qué hacemos: diseño y desarrollo de webs a medida, con animaciones y pensadas para el móvil.
 - Para quién: negocios pequeños en España, como barberías, peluquerías, gimnasios, cafeterías, restaurantes, clínicas y tiendas.
 - Plazo: de 5 a 10 días desde que empezamos.
-- Precio: presupuesto sin compromiso según lo que necesite cada negocio. Dominio y hosting (en Vercel) incluidos.
+- Precio: desde 700 €, con presupuesto cerrado según lo que necesite cada negocio. Dominio y hosting (en Vercel) incluidos.
 - Cómo trabajamos: en remoto, por correo, llamada o videollamada. El cliente ve el diseño antes de publicarlo.
 - Contacto: focowebstudio@gmail.com o el formulario de https://focowebstudio.com/contacto.html
 
