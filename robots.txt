@@ -10,5 +10,6 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: *
 Allow: /
+Disallow: /borradores/
 
 Sitemap: https://focowebstudio.com/sitemap.xml

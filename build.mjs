@@ -38,6 +38,7 @@ const bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Claude-SearchBot', 'Cl
 writeFileSync('robots.txt', `${bots.map(b => `User-agent: ${b}`).join(`
 `)}
 Allow: /
+Disallow: /borradores/
 
 Sitemap: https://focowebstudio.com/sitemap.xml
 `);
