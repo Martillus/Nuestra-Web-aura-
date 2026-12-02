@@ -16,12 +16,10 @@
 <meta name="theme-color" content="#01032a">
 <link rel="icon" href="favicon.png" type="image/png">
 <script>document.documentElement.classList.replace('no-js','js');try{if(sessionStorage.getItem('foco-t'))document.documentElement.classList.add('is-transition')}catch(e){}</script>
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600&f[]=satoshi@400,500,700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Outfit:wght@700&display=swap">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="preload" href="fonts/clash-display-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css?v=31ed8457">
+<link rel="stylesheet" href="css/styles.css?v=6683408f">
 </head>
 <body class="is-home">
 <a class="sr-only" href="#main">Saltar al contenido</a>
@@ -44,7 +42,7 @@
 <header class="header">
   <div class="wrap header__bar">
     <a class="logo" href="index.html" data-title="Inicio" aria-label="Foco Web Studio, inicio">
-      <img class="logo--light" src="assets/brand/foco-logo-footer.png" alt="" width="220" height="111">
+      <img loading="lazy" decoding="async" class="logo--light" src="assets/brand/foco-logo-footer.png" alt="" width="220" height="111">
       <img class="logo--dark" src="assets/brand/foco-logo-nav.png" alt="" width="150" height="76">
     </a>
     <nav class="nav" aria-label="Principal">
@@ -157,7 +155,7 @@
 
 <section class="expand" data-theme="dark" aria-label="Diseño que se siente">
   <div class="expand__sticky">
-    <div class="expand__frame"><img src="img/luz-b.jpg" alt="" width="2400" height="1500"></div>
+    <div class="expand__frame"><img loading="lazy" decoding="async" src="img/luz-b.webp" alt="" width="2400" height="1500"></div>
     <div class="expand__text"><p class="d-xl">Diseño que <em>se siente.</em></p></div>
     <div class="expand__side"><span>Cada detalle cuenta</span><span>(02)</span></div>
   </div>
@@ -210,7 +208,7 @@
     </div>
   </div>
   <div class="reveal-img" aria-hidden="true">
-    <img src="img/luz-a.jpg" alt=""><img src="img/luz-c.jpg" alt=""><img src="img/luz-f.jpg" alt=""><img src="img/luz-e.jpg" alt=""><img src="img/luz-b.jpg" alt="">
+    <img loading="lazy" decoding="async" src="img/luz-a.webp" alt=""><img loading="lazy" decoding="async" src="img/luz-c.webp" alt=""><img loading="lazy" decoding="async" src="img/luz-f.webp" alt=""><img loading="lazy" decoding="async" src="img/luz-e.webp" alt=""><img loading="lazy" decoding="async" src="img/luz-b.webp" alt="">
   </div>
 </section>
 
@@ -246,22 +244,22 @@
         <a class="btn btn--ghost" href="proceso.html" data-title="Proceso" data-magnetic><span class="roll"><span data-text="Ver el proceso">Ver el proceso</span></span></a>
       </div>
       <article class="hcard" data-cursor="Paso 1">
-        <div class="hcard__img"><img src="img/luz-a.jpg" alt=""></div>
+        <div class="hcard__img"><img loading="lazy" decoding="async" src="img/luz-a.webp" alt=""></div>
         <span class="hcard__num">01</span>
         <div><h3>Nos cuentas tu negocio</h3><p>Rellenas el formulario o hablamos. Entendemos qué haces, a quién y qué necesitas de tu web.</p></div>
       </article>
       <article class="hcard" data-cursor="Paso 2">
-        <div class="hcard__img"><img src="img/luz-c.jpg" alt=""></div>
+        <div class="hcard__img"><img loading="lazy" decoding="async" src="img/luz-c.webp" alt=""></div>
         <span class="hcard__num">02</span>
         <div><h3>Diseñamos tu web</h3><p>Creamos una propuesta visual a medida con tus textos, tus fotos y tu estilo.</p></div>
       </article>
       <article class="hcard" data-cursor="Paso 3">
-        <div class="hcard__img"><img src="img/luz-f.jpg" alt=""></div>
+        <div class="hcard__img"><img loading="lazy" decoding="async" src="img/luz-f.webp" alt=""></div>
         <span class="hcard__num">03</span>
         <div><h3>La desarrollamos</h3><p>Le damos vida con animaciones, la dejamos rápida y perfecta en el móvil.</p></div>
       </article>
       <article class="hcard" data-cursor="Paso 4">
-        <div class="hcard__img"><img src="img/luz-e.jpg" alt=""></div>
+        <div class="hcard__img"><img loading="lazy" decoding="async" src="img/luz-e.webp" alt=""></div>
         <span class="hcard__num">04</span>
         <div><h3>La publicamos</h3><p>Con tu dominio y el hosting incluidos. En 5 a 10 días, tu negocio en foco.</p></div>
       </article>
@@ -280,17 +278,17 @@
     </div>
     <div class="stack">
       <article class="stack__card">
-        <div class="bgimg"><img src="img/luz-a.jpg" alt=""></div>
+        <div class="bgimg"><img loading="lazy" decoding="async" src="img/luz-a.webp" alt=""></div>
         <div class="stack__top"><span class="idx" style="color:inherit">01 / Velocidad</span><div><h3 class="d-m" style="margin-bottom:20px">Tu web, lista en días.</h3><p>Entre 5 y 10 días desde que empezamos. Sin esperas de meses ni reuniones eternas.</p></div></div>
         <span class="stack__big">5–10<br>días</span>
       </article>
       <article class="stack__card">
-        <div class="bgimg"><img src="img/luz-f.jpg" alt=""></div>
+        <div class="bgimg"><img loading="lazy" decoding="async" src="img/luz-f.webp" alt=""></div>
         <div class="stack__top"><span class="idx" style="color:inherit">02 / Precio</span><div><h3 class="d-m" style="margin-bottom:20px">Precio para negocios pequeños.</h3><p>Un presupuesto ajustado a lo que necesitas, con el dominio y el hosting ya incluidos.</p></div></div>
         <span class="stack__big">Todo<br>incluido</span>
       </article>
       <article class="stack__card">
-        <div class="bgimg"><img src="img/luz-c.jpg" alt=""></div>
+        <div class="bgimg"><img loading="lazy" decoding="async" src="img/luz-c.webp" alt=""></div>
         <div class="stack__top"><span class="idx" style="color:inherit">03 / Diseño</span><div><h3 class="d-m" style="margin-bottom:20px">Diseño que no parece de plantilla.</h3><p>Cada web se diseña desde cero para tu negocio, con detalles y movimiento que se recuerdan.</p></div></div>
         <span class="stack__big">0<br>plantillas</span>
       </article>
@@ -352,11 +350,11 @@
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
-<script type="module" src="js/main.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script type="module" src="js/main.js?v=ff25d4f8"></script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 

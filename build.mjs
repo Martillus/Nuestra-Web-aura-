@@ -1,6 +1,9 @@
 // Monta cada página: src/pages/*.html dentro de src/layout.html  ->  ./<página>.html
 // Uso: node build.mjs
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+// {{v:ruta}} -> huella corta del archivo, para que el navegador pida la versión nueva cuando cambie
+const ver = p => createHash('md5').update(readFileSync(p)).digest('hex').slice(0, 8);
 const layout = readFileSync('src/layout.html', 'utf8');
 const navs = ['inicio', 'servicios', 'proceso', 'estudio', 'contacto'];
 const urls = [];
@@ -17,7 +20,8 @@ for (const file of readdirSync('src/pages').filter(f => f.endsWith('.html'))) {
     .replaceAll('{{description}}', meta.description || '')
     .replaceAll('{{wipe}}', meta.wipe || 'Foco')
     .replaceAll('{{bodyClass}}', meta.bodyClass || '')
-    .replace('{{content}}', content.trim());
+    .replace('{{content}}', content.trim())
+    .replace(/\{\{v:([^}]+)\}\}/g, (_, p) => ver(p));
   for (const n of navs) html = html.replace(`{{nav_${n}}}`, meta.nav === n ? 'aria-current="page"' : '');
   writeFileSync(file, html);
   console.log('built', file);

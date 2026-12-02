@@ -16,12 +16,10 @@
 <meta name="theme-color" content="#01032a">
 <link rel="icon" href="favicon.png" type="image/png">
 <script>document.documentElement.classList.replace('no-js','js');try{if(sessionStorage.getItem('foco-t'))document.documentElement.classList.add('is-transition')}catch(e){}</script>
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600&f[]=satoshi@400,500,700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Outfit:wght@700&display=swap">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="preload" href="fonts/clash-display-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css?v=31ed8457">
+<link rel="stylesheet" href="css/styles.css?v=6683408f">
 </head>
 <body class="">
 <a class="sr-only" href="#main">Saltar al contenido</a>
@@ -44,7 +42,7 @@
 <header class="header">
   <div class="wrap header__bar">
     <a class="logo" href="index.html" data-title="Inicio" aria-label="Foco Web Studio, inicio">
-      <img class="logo--light" src="assets/brand/foco-logo-footer.png" alt="" width="220" height="111">
+      <img loading="lazy" decoding="async" class="logo--light" src="assets/brand/foco-logo-footer.png" alt="" width="220" height="111">
       <img class="logo--dark" src="assets/brand/foco-logo-nav.png" alt="" width="150" height="76">
     </a>
     <nav class="nav" aria-label="Principal">
@@ -75,7 +73,7 @@
 
 <main id="main">
 <section class="phero" data-theme="dark">
-  <div class="phero__bg" aria-hidden="true"><img src="img/luz-f.jpg" alt="" data-bgshift></div>
+  <div class="phero__bg" aria-hidden="true"><img src="img/luz-f.webp" alt="" data-bgshift></div>
   <div class="wrap">
     <span class="label" data-intro>(Proceso)</span>
     <h1 class="d-xxl" style="margin-top:28px">Proceso</h1>
@@ -105,7 +103,7 @@
           <p class="lead" data-fade>Rellenas el formulario o hablamos. Queremos entender qué haces, quiénes son tus clientes y qué quieres conseguir con la web.</p>
           <div class="step__meta" data-fade><span class="chip">Formulario</span><span class="chip">Presupuesto</span><span class="chip">Sin compromiso</span></div>
         </div>
-        <figure class="step__media" data-parallax><img src="img/luz-a.jpg" alt="" loading="lazy"></figure>
+        <figure class="step__media" data-parallax><img src="img/luz-a.webp" alt="" loading="lazy"></figure>
       </article>
       <article class="step">
         <span class="step__dot" aria-hidden="true"></span>
@@ -115,7 +113,7 @@
           <p class="lead" data-fade>Preparamos una propuesta visual a medida con tus textos, tus fotos y tus servicios. Te la enseñamos antes de seguir.</p>
           <div class="step__meta" data-fade><span class="chip">Identidad visual</span><span class="chip">Estructura</span><span class="chip">Tu visto bueno</span></div>
         </div>
-        <figure class="step__media" data-parallax><img src="img/luz-c.jpg" alt="" loading="lazy"></figure>
+        <figure class="step__media" data-parallax><img src="img/luz-c.webp" alt="" loading="lazy"></figure>
       </article>
       <article class="step">
         <span class="step__dot" aria-hidden="true"></span>
@@ -125,7 +123,7 @@
           <p class="lead" data-fade>Construimos la web con animaciones, la dejamos rápida y la probamos en móvil, tablet y ordenador.</p>
           <div class="step__meta" data-fade><span class="chip">Animación</span><span class="chip">Móvil</span><span class="chip">Velocidad</span></div>
         </div>
-        <figure class="step__media" data-parallax><img src="img/luz-b.jpg" alt="" loading="lazy"></figure>
+        <figure class="step__media" data-parallax><img src="img/luz-b.webp" alt="" loading="lazy"></figure>
       </article>
       <article class="step">
         <span class="step__dot" aria-hidden="true"></span>
@@ -135,7 +133,7 @@
           <p class="lead" data-fade>Conectamos tu dominio, la subimos a Vercel y queda online. De la primera conversación a tu web publicada, en 5 a 10 días.</p>
           <div class="step__meta" data-fade><span class="chip">Dominio</span><span class="chip">Hosting</span><span class="chip">Online</span></div>
         </div>
-        <figure class="step__media" data-parallax><img src="img/luz-e.jpg" alt="" loading="lazy"></figure>
+        <figure class="step__media" data-parallax><img src="img/luz-e.webp" alt="" loading="lazy"></figure>
       </article>
     </div>
   </div>
@@ -143,7 +141,7 @@
 
 <section class="expand" data-theme="dark" aria-label="En 5 a 10 días">
   <div class="expand__sticky">
-    <div class="expand__frame"><img src="img/luz-f.jpg" alt="" width="2400" height="1500" loading="lazy"></div>
+    <div class="expand__frame"><img src="img/luz-f.webp" alt="" width="2400" height="1500" loading="lazy"></div>
     <div class="expand__text"><p class="d-xl">De la idea a <em>online.</em></p></div>
     <div class="expand__side"><span>Sin esperas de meses</span><span>5–10 días</span></div>
   </div>
@@ -212,11 +210,11 @@
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
-<script type="module" src="js/main.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script type="module" src="js/main.js?v=ff25d4f8"></script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 
